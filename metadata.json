@@ -1,0 +1,5 @@
+{
+  "name": "Min Vejr App",
+  "description": "En smuk og præcis vejr-app, der viser vejret for din nuværende placering, time for time og de næste 7 dage.",
+  "requestFramePermissions": []
+}
